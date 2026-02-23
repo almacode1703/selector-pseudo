@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Selectors & Pseudo Class Elements</title>
+
+    <style>
+     
+        input[type="email"]{
+            border: 2px solid brown;
+        }
+
+        input[type="password"]{
+           border: 2px solid green;
+        }
+
+        ul > li {
+            color:blue
+        }
+
+        h1+p+p+b {
+            color:green
+        }
+
+
+        button {
+            border: none;
+            background-color: lightslategrey;
+            padding:10px 14px;
+            color:aliceblue;
+            box-shadow: 0px 2px 3px 0px lightgray;
+            border-radius: 3px;
+        }
+        /* Pseudo classs */
+
+        button:hover{
+            background-color: black;
+            color:white;
+            transform: scale(1.03);
+            cursor: pointer;
+            box-shadow: 0px 2px 3px 0px darkgray;
+        }
+
+        #testId li {
+            list-style-type: none;
+        }
+
+        #testId li:nth-child(3){
+            background-color: orange;
+            max-width: fit-content;
+            padding: 1rem;
+        }
+
+        div:not(.class1){
+            /* background-color: gray; */
+        }
+
+        .decorated::before{
+            content: "🚀";
+            color:blue;
+        }
+
+        .decorated::after{
+            content:"🐐"
+        }
+
+        h1::first-letter{
+            font-size:72px
+        }
+
+
+
+    </style>
+
+
+</head>
+<body>
+     <!-- Input -->
+      <form action="">
+          <div>
+            <input type="email" name="" id="" placeholder="e.g. john@gmail.com"><br><br>
+            <input type="password" name="" id="">
+          </div>
+      </form>
+    
+    <!-- Descendant Selector -->
+       <ul>
+        <li>First</li>
+        <li>Second</li>
+        <li>Third</li>
+        <div>
+            <div>
+                <li>Test</li>
+            </div>
+        </div>
+       </ul> 
+
+    <!--Sibling Selector  -->
+        <div>
+            <h1>Heading Sibling</h1>
+            <p>Para Sibling</p>
+            <p>Para2 Sibling</p>
+            <b>Strong</b>
+        </div> <br>
+
+    <!-- Pseudo Classes  -->
+    <button>Click Me</button>
+
+
+    <!-- nth Child -->
+     <ul id="testId">
+         <li>One</li>
+         <li>Two</li>
+         <li>Three</li>
+         <li>Four</li>
+         <li>Five</li>
+     </ul>
+
+       <div class="class1">Class1</div>
+       <div class="class2">Class2</div>
+       <div class="class3">Class3</div>
+       <div class="class4">Class4</div>
+
+
+       <!-- Pseudo Elements -->
+
+       <div class="decorated">Content</div>
+       <div class="decorated">Content</div>
+       <div class="decorated">Content</div>
+       <div class="decorated">Content</div>
+       <div class="decorated">Content</div>
+
+</body>
+</html>
